@@ -66,7 +66,7 @@ export default function Services() {
               <img
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 alt="Web Development mockup"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvBdqtRc2rD2dfd_-xot1ISLdcKPwVsVp0cdRcHVzZ9v8R_RaTTRu206R9mxVkl_jfknUy4y_IodysWlG4RMWlJUozeH2plE_W6ZqW4b9tI1OEO_UyUPniUtF58eK66tw616PUIlEMEkcHh1XDc7A8U0uCx1jJdvnnot7K-qFz-H4tlqfh2azWq-Pb6_jpoRen31vHPbBG_WKMwfTCgkFbJRQfmr-k54nvze80UU3iWoWfGgdhdCId"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvBdqtRc2rD2dfd_-xot1ISLdcKPwVsVp0cdRcHVzZ9v8R_RaTTRu206R9mxVkl_jfknUy4y_IodysWlG4RMWlJUozeH2plE_W6ZqW4b9tI1OEO_UyUPniUtF58eK66tw616PUIlEMEkcHh1XDc7A8U0uCx1jJdvnnot7K-qFz-H4tlqfh2azWq-Pb6_jpoRen31vHPbBG_WKMwfTCgkFbJRQfmr-k54nvze80UU3iWoWfGgdhdCId=w2048"
               />
             </div>
             <div className="absolute -bottom-8 -left-8 w-48 h-48 bg-accent-purple/20 blur-3xl rounded-full"></div>
@@ -107,7 +107,7 @@ export default function Services() {
                 <img
                   className="w-full h-full object-cover"
                   alt="Mobile App mockup"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjh2UjPr834QkDm50TLakAzy09xz2xxlpWFlFzUPkeMoKyLJSloEus4zUc_vJkX3k1ewzFuvGf_S8bXUjaB8eTQUqBCdqE2gfE9dthHu1bigRS4I2-efQ6SsKZ261Aq7xnzDImvhly66UEhTnjugOD4W4pDNFVcBWSi5WGlhs9OslL8Q-HffBqJcdPF9PGNseWzgo3HFwWfyZJ0tVU0jWHdc6nVR4RhLlBTbrtRsmynZn-rwYumngF"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjh2UjPr834QkDm50TLakAzy09xz2xxlpWFlFzUPkeMoKyLJSloEus4zUc_vJkX3k1ewzFuvGf_S8bXUjaB8eTQUqBCdqE2gfE9dthHu1bigRS4I2-efQ6SsKZ261Aq7xnzDImvhly66UEhTnjugOD4W4pDNFVcBWSi5WGlhs9OslL8Q-HffBqJcdPF9PGNseWzgo3HFwWfyZJ0tVU0jWHdc6nVR4RhLlBTbrtRsmynZn-rwYumngF=w2048"
                 />
               </div>
               {/* Floating decorative elements */}
@@ -217,7 +217,7 @@ export default function Services() {
             <img
               className="rounded-xl w-full h-96 object-cover opacity-80"
               alt="AI visualization"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuCXEIU2ZbTIoclUGHsxiTp2SEuWI8RBU9g-GLpnIStbuFDshzzMSE7JNJwlzh_N2QQASPeXIMS1uslVwIP0u-ON_2Ub3VtznDe7JI2De8ZC7HJx5bPuPyQH2KinzYOTBzAzuoP7NEJWcpKwYHxno3lw19LfnID_0lJ8A4TpQjz6YvP48XAgEw8QvDZrFXRZ4dBzJIgq5rB1e8qTBsRj43rl5IBAOzpX5FOOxnix92H6w34_hqSdwr"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuCXEIU2ZbTIoclUGHsxiTp2SEuWI8RBU9g-GLpnIStbuFDshzzMSE7JNJwlzh_N2QQASPeXIMS1uslVwIP0u-ON_2Ub3VtznDe7JI2De8ZC7HJx5bPuPyQH2KinzYOTBzAzuoP7NEJWcpKwYHxno3lw19LfnID_0lJ8A4TpQjz6YvP48XAgEw8QvDZrFXRZ4dBzJIgq5rB1e8qTBsRj43rl5IBAOzpX5FOOxnix92H6w34_hqSdwr=w2048"
             />
           </ScrollReveal>
         </div>
@@ -232,7 +232,7 @@ export default function Services() {
                 <img
                   className="w-full rounded border border-glass-border"
                   alt="Dashboard interface"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-SuARTn4mEHxIJFCKA6K0GT0fyuaYSpuyl5xYpER95DDYVlgDcI05aI1TWs-913_cscqv07BGFWylTSfzliw1qWrYoKlrcLk1z0xmY3vcuXHjo5vRyjm9SbfSwuEooes5vJKZp92x1_RyOjZ4WMv-KitmvQBqJhQPDbhjT8WXNlhxnsCwAr7b-eBZhhBW1XrowUd8kEHutxYUfMwGopKDuFdtVwwU99D8bcY-lus2fSNuhLLGsNR-"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-SuARTn4mEHxIJFCKA6K0GT0fyuaYSpuyl5xYpER95DDYVlgDcI05aI1TWs-913_cscqv07BGFWylTSfzliw1qWrYoKlrcLk1z0xmY3vcuXHjo5vRyjm9SbfSwuEooes5vJKZp92x1_RyOjZ4WMv-KitmvQBqJhQPDbhjT8WXNlhxnsCwAr7b-eBZhhBW1XrowUd8kEHutxYUfMwGopKDuFdtVwwU99D8bcY-lus2fSNuhLLGsNR-=w2048"
                 />
               </div>
               <div className="absolute -top-10 -right-10 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>

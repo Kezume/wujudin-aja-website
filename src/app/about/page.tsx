@@ -31,7 +31,7 @@ export default function About() {
           <img
             className="w-full h-full object-cover"
             alt="Digital studio"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAclxIoTlV6XzffWRHt_zfOrMRyEaY8Eh0h5B9GbU2i0WXqXdI0VxjURVX73YwE_h_-45ZDRqd8d35HXZbqrrJlk9jQHS5bbDVXCX6CA60Ii9jkhQQfU5LMaCAi_peZyvcn4uF6Q5Gar55PEl3cfRQ3Mb5OeziA3qdpgomQYWARmtzCbR1Qcws0SNEK-G48BMNq0ZDEG8nMUZZm4Jan3TjcwdTlXmY2u3E3GhDouUP1gAuXsxRz9x9a"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAclxIoTlV6XzffWRHt_zfOrMRyEaY8Eh0h5B9GbU2i0WXqXdI0VxjURVX73YwE_h_-45ZDRqd8d35HXZbqrrJlk9jQHS5bbDVXCX6CA60Ii9jkhQQfU5LMaCAi_peZyvcn4uF6Q5Gar55PEl3cfRQ3Mb5OeziA3qdpgomQYWARmtzCbR1Qcws0SNEK-G48BMNq0ZDEG8nMUZZm4Jan3TjcwdTlXmY2u3E3GhDouUP1gAuXsxRz9x9a=w2048"
           />
         </ScrollReveal>
       </section>
@@ -64,7 +64,7 @@ export default function About() {
               <img
                 className="w-full h-full object-cover rounded-lg shadow-sm"
                 alt="Digital wireframes"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj7vnZ7tuMiYlH67abYc7PK3_cT-vc0BJHECNylY7C1hk1PNqvGmAroxr4GmGw782M1xMu4o_y842RzDxyR4XbRcA9i32Pv2a7cNlLubJcgDAmTFbU965GP0sACWUHcFXVNLFgPsN1tSIYWGoSVOwu2y6dGpRa-lyQ_p3dVnUwxmmDgXLFZjt8U3QPc8d1ZrKZ_Xt5OeqG7mDwndYgphW_iKam5_jMYcd-dMBOY3W-dZr11YznVFau"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj7vnZ7tuMiYlH67abYc7PK3_cT-vc0BJHECNylY7C1hk1PNqvGmAroxr4GmGw782M1xMu4o_y842RzDxyR4XbRcA9i32Pv2a7cNlLubJcgDAmTFbU965GP0sACWUHcFXVNLFgPsN1tSIYWGoSVOwu2y6dGpRa-lyQ_p3dVnUwxmmDgXLFZjt8U3QPc8d1ZrKZ_Xt5OeqG7mDwndYgphW_iKam5_jMYcd-dMBOY3W-dZr11YznVFau=w2048"
               />
             </div>
           </ScrollReveal>

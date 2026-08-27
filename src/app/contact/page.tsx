@@ -76,7 +76,7 @@ export default function Contact() {
               <img
                 className="absolute inset-0 w-full h-full object-cover"
                 alt="SCBD map"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd2BtTh36_sYgdmJEueLhGjszIu19BSMHhZxzQgaPsWPev39iDGU8rI5I08PRSsWy2DZGmHlm4zJl1RGpyshz8EJl71eYnKTBKPUwpbB_y0B8sCpG2HBPpjOEs-KQZd-c3x_OrSKHsbjLg0GvFKKpyjG5u-xR1TaOXqy2SGb23SoYGrNdAfo8yFfZY3KWwdAsoqSJ_It3rHrByvXZGHhY7IrGdU94JPZoYr9FFytg1c0bm04CWDcRm"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd2BtTh36_sYgdmJEueLhGjszIu19BSMHhZxzQgaPsWPev39iDGU8rI5I08PRSsWy2DZGmHlm4zJl1RGpyshz8EJl71eYnKTBKPUwpbB_y0B8sCpG2HBPpjOEs-KQZd-c3x_OrSKHsbjLg0GvFKKpyjG5u-xR1TaOXqy2SGb23SoYGrNdAfo8yFfZY3KWwdAsoqSJ_It3rHrByvXZGHhY7IrGdU94JPZoYr9FFytg1c0bm04CWDcRm=w2048"
               />
               <div className="absolute bottom-6 left-6 right-6 p-4 glass-card rounded-md flex items-center justify-between">
                 <div>

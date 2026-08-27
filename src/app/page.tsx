@@ -34,7 +34,7 @@ export default function Home() {
             <img
               className="w-full h-auto object-cover"
               alt="Premium high-fidelity mockup"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkrboufuC-_f8FiaNp5c8vQsgdi-4oI-BIidKuNhCbkRMX04A_WSMq6mLoLTnhqiUIBD8D00h9arSSXMdzbnOM3zJ9XDfuiETTOTdj00Gx-ioxVihNhgOk1TowsGTl0lP5Xwvnpax2-VeEBdTQrv5WXasFtI3jinEgvj_-8ILakA_Rg9WM-3L644JJ5dgWeXa5iaJDlLkoRoYxAgnq2ex0fW-aN2RLosLjjLqBk8xLNex7YcAiFArm"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkrboufuC-_f8FiaNp5c8vQsgdi-4oI-BIidKuNhCbkRMX04A_WSMq6mLoLTnhqiUIBD8D00h9arSSXMdzbnOM3zJ9XDfuiETTOTdj00Gx-ioxVihNhgOk1TowsGTl0lP5Xwvnpax2-VeEBdTQrv5WXasFtI3jinEgvj_-8ILakA_Rg9WM-3L644JJ5dgWeXa5iaJDlLkoRoYxAgnq2ex0fW-aN2RLosLjjLqBk8xLNex7YcAiFArm=w2048"
             />
           </div>
           {/* Decorative elements */}
@@ -127,7 +127,7 @@ export default function Home() {
                 <img
                   className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
                   alt="FinVelo Dashboard"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIkzkVCF-S1KtyYvk6l6C1iBC53_xFnqDZSWM9YGX-K-ytJcLZNlAUvIP0kmKFbynk-Ul0_0HH75TklyJar4Cmu0CTZFK0N5J5aQvONbqkRXXHt51LNzb8bgYD3CsGWIcfB1ErU0QD2d6DaGJcUl4us-sW10AKpbHBhC9og9F1Pg_CTooBn6sRKoOtkaLOjsM77GXKeFldzLjk97DYC7C9NFxhdjdei1-bHKibxOXGPiwT8gLxvhOX"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIkzkVCF-S1KtyYvk6l6C1iBC53_xFnqDZSWM9YGX-K-ytJcLZNlAUvIP0kmKFbynk-Ul0_0HH75TklyJar4Cmu0CTZFK0N5J5aQvONbqkRXXHt51LNzb8bgYD3CsGWIcfB1ErU0QD2d6DaGJcUl4us-sW10AKpbHBhC9og9F1Pg_CTooBn6sRKoOtkaLOjsM77GXKeFldzLjk97DYC7C9NFxhdjdei1-bHKibxOXGPiwT8gLxvhOX=w2048"
                 />
               </div>
               <div className="md:w-2/5 space-y-6">
@@ -147,7 +147,7 @@ export default function Home() {
                 <img
                   className="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700"
                   alt="Vertex Living"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfirXwyCBVFNRX9HAczzwizM3nQIdiyr0TJDB5yx52iNVvGHCO96dtTrQz9WnapXB_XuUhnZk6WbUsCMvVXVEyLKk9np7Fo5hN_6ID-zEXQye6wDgringT7ZjjDFnamShg4jJruGn_CT4Vv9P1nl0_beDulaOjSC48vhus1Bfhu5POfkhsoEmGQ5st7S3QtIt8W_2yCmwugWFKDmx2ZpCaFgaqClmRvadMVPV2ouVogATaUOJE6z3a"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfirXwyCBVFNRX9HAczzwizM3nQIdiyr0TJDB5yx52iNVvGHCO96dtTrQz9WnapXB_XuUhnZk6WbUsCMvVXVEyLKk9np7Fo5hN_6ID-zEXQye6wDgringT7ZjjDFnamShg4jJruGn_CT4Vv9P1nl0_beDulaOjSC48vhus1Bfhu5POfkhsoEmGQ5st7S3QtIt8W_2yCmwugWFKDmx2ZpCaFgaqClmRvadMVPV2ouVogATaUOJE6z3a=w2048"
                 />
               </div>
               <div className="md:w-2/5 space-y-6">
@@ -175,7 +175,7 @@ export default function Home() {
               <img
                 className="w-full h-full object-cover"
                 alt="Professional team"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMQ8O4lDGI00k2D2a7mxZZ0QIKJP63QTls8XHGy0E6JE-fBoXGetgE4aJJtBOHc4oQC6kMc68Zh1hTDkUed_PWKpq6VUtwrjlRt3dkescwSLPhTN4WjEhRwJCWU-cFRyYH2YvVrb36tJto3k67VkdsVvovk7fbxHLEG3LxjWLvxptOban8ewPDA5aqBKv11G9lGUr8DiuOFspJAk1xcUr3oXOsT8gzqK5xBeSOVHXgCgV3_7EajmY0"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMQ8O4lDGI00k2D2a7mxZZ0QIKJP63QTls8XHGy0E6JE-fBoXGetgE4aJJtBOHc4oQC6kMc68Zh1hTDkUed_PWKpq6VUtwrjlRt3dkescwSLPhTN4WjEhRwJCWU-cFRyYH2YvVrb36tJto3k67VkdsVvovk7fbxHLEG3LxjWLvxptOban8ewPDA5aqBKv11G9lGUr8DiuOFspJAk1xcUr3oXOsT8gzqK5xBeSOVHXgCgV3_7EajmY0=w2048"
               />
             </div>
             <div className="absolute -bottom-8 -right-8 bg-white p-8 rounded-lg shadow-lg border border-glass-border">
@@ -264,7 +264,7 @@ export default function Home() {
                 <img
                   className="w-full h-full object-cover"
                   alt="Aditya Pratama"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjYcbZmJQpTOTqarz7AVY_tsTSx8MvouNtLp4CoINuRh1D5pESMCQUENVKWT3RvDjcqWdyPSWnrTOEYqfV0kbAf8sotGY-FzWqzpbMdTpmORwRrL6FTCFV51w7vnYnF0nVkcceLxhYBrQUr73U4OOMGx11Ke4dR0xq9CpHNKHgkrHcWzd0i5_0-TMkmp8f6byGXkb3WRLVnAwyhTbGtGJ6kS-jeDHjBlc2rIP8sUvSC2oiS8Q4U-PG"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjYcbZmJQpTOTqarz7AVY_tsTSx8MvouNtLp4CoINuRh1D5pESMCQUENVKWT3RvDjcqWdyPSWnrTOEYqfV0kbAf8sotGY-FzWqzpbMdTpmORwRrL6FTCFV51w7vnYnF0nVkcceLxhYBrQUr73U4OOMGx11Ke4dR0xq9CpHNKHgkrHcWzd0i5_0-TMkmp8f6byGXkb3WRLVnAwyhTbGtGJ6kS-jeDHjBlc2rIP8sUvSC2oiS8Q4U-PG=w2048"
                 />
               </div>
               <div>

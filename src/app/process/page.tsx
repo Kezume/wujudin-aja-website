@@ -60,7 +60,7 @@ export default function Process() {
               <img
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 alt="Discovery session"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK97-KqFCn1QTcQS0bPxzlqv_Tn5iCXuKqHKRpe83ndBqdfqVVZ8e8WPCNYQCmSPNfywl5RBhIbdjrV59Tqt1EAFkpNrDCCVKZPt6UlAvFdcvC_fEutCZtCWbV3O0IZunS1f6sgCYf9Glr6Z9YLe5XCG5koG7gJ-wJGPsvYDrRJeN8aaSM3zzT-fZFGUEO0kIzDH3eIPwkT6JdrWBBJ8qcFpwnrh-6lg5GlcTJPsj0u2N1cUxUYuv8"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK97-KqFCn1QTcQS0bPxzlqv_Tn5iCXuKqHKRpe83ndBqdfqVVZ8e8WPCNYQCmSPNfywl5RBhIbdjrV59Tqt1EAFkpNrDCCVKZPt6UlAvFdcvC_fEutCZtCWbV3O0IZunS1f6sgCYf9Glr6Z9YLe5XCG5koG7gJ-wJGPsvYDrRJeN8aaSM3zzT-fZFGUEO0kIzDH3eIPwkT6JdrWBBJ8qcFpwnrh-6lg5GlcTJPsj0u2N1cUxUYuv8=w2048"
               />
               <div className="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
             </div>
@@ -122,7 +122,7 @@ export default function Process() {
               <img
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 alt="Wireframing"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL8d2_ggV2HWdBF4I1DF6D4on9bhks55reda83ykHgbQkNOwyyjhhTaRe3UUbCmCWiiUQtDAMThCafTaa741-uyKEUhgo75vhh5mSmBR4u_Q4StJtqrpxW-x1NeMjy6xO13jpQSmH3CBIhzXJ8U4ZlOvAXGX1d5IypRs0szLNCwnoih4glhxWRG4JZRkJbD3Jb2WnLAztENtIkIjV9VB031Mj3Unt6ptMNHSnitBBkBroPtuZIHysH"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAL8d2_ggV2HWdBF4I1DF6D4on9bhks55reda83ykHgbQkNOwyyjhhTaRe3UUbCmCWiiUQtDAMThCafTaa741-uyKEUhgo75vhh5mSmBR4u_Q4StJtqrpxW-x1NeMjy6xO13jpQSmH3CBIhzXJ8U4ZlOvAXGX1d5IypRs0szLNCwnoih4glhxWRG4JZRkJbD3Jb2WnLAztENtIkIjV9VB031Mj3Unt6ptMNHSnitBBkBroPtuZIHysH=w2048"
               />
             </div>
             <h3 className="font-display-xl text-2xl mb-2">Wireframing</h3>
@@ -133,7 +133,7 @@ export default function Process() {
               <img
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 alt="Visual Identity"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH_RdE8Lcq1uuylPkvTSVqjquvG-EBtpdMFHP6Q_QtsDvi_qUQiPqXr2SRXTJrdTILSrDapUDRmyhdZINGqTFY3S68HTWNYBuudtl6haC_6xS1-ERO_5R5_1ERTn1IA1S6fhOVyiMqYUugBPmlFmoCz0aZFxTyZj7PjPEDD4BFmMl6_yq-siPBhZLK7FxCwWT9ucTgjZWs6bi5YTqu3h2mnUaY0KgelAdq3pRcAyH68-GN8GWxknDw"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH_RdE8Lcq1uuylPkvTSVqjquvG-EBtpdMFHP6Q_QtsDvi_qUQiPqXr2SRXTJrdTILSrDapUDRmyhdZINGqTFY3S68HTWNYBuudtl6haC_6xS1-ERO_5R5_1ERTn1IA1S6fhOVyiMqYUugBPmlFmoCz0aZFxTyZj7PjPEDD4BFmMl6_yq-siPBhZLK7FxCwWT9ucTgjZWs6bi5YTqu3h2mnUaY0KgelAdq3pRcAyH68-GN8GWxknDw=w2048"
               />
             </div>
             <h3 className="font-display-xl text-2xl mb-2">Visual Identity</h3>
@@ -144,7 +144,7 @@ export default function Process() {
               <img
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 alt="Prototyping"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHd_X73zgtbVxuj-NeWom5-C50WcVtd4lB76u4FPjroBOrwbn0JpDm9Dy99NuIR2TfdU85MZReMQK3w3Cyihtk-zD2UJD7eB_eF7Og7AiRgVTeEnk-VaKZzmDTXW0S4U-YXRQeOy-dHeKi0NQv_KTj094coeL6m3sEqT6iqV8pj2BBtRI48oJaQ__lSYld892X9F-C1ayAsNoGfPq4bB78xbOrybGoLmHTLs4jaq9GMpgK2_c1SJIW"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHd_X73zgtbVxuj-NeWom5-C50WcVtd4lB76u4FPjroBOrwbn0JpDm9Dy99NuIR2TfdU85MZReMQK3w3Cyihtk-zD2UJD7eB_eF7Og7AiRgVTeEnk-VaKZzmDTXW0S4U-YXRQeOy-dHeKi0NQv_KTj094coeL6m3sEqT6iqV8pj2BBtRI48oJaQ__lSYld892X9F-C1ayAsNoGfPq4bB78xbOrybGoLmHTLs4jaq9GMpgK2_c1SJIW=w2048"
               />
             </div>
             <h3 className="font-display-xl text-2xl mb-2">Prototyping</h3>

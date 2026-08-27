@@ -12,7 +12,7 @@ const projects = [
     title: "Lumina SaaS Platform",
     category: "Web",
     tags: "Web Platform",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBcVP8dEEfbkKbFmUFX00gCsUGx--Sfa7WfsvMOgZbsi5mbgVwoQmUT1tmPfuhCYMxbNI10qZrmNxxc_61_ddRDx_zmb7SuOTG5Q3MeG0ddY7ZTvtK0fFt_b_MRfPHulV4w2sAWK9lOqskc6mEEZlsfspUfYhVaRhspiRiqbiv5hK04ZlaKYAQ07Ckv_h_wiuWt2lZHe_REzHNsP6MP6blXAI4-0npQBolr55AOMkODK-sREz0obAXx",
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop",
     colSpan: "md:col-span-7",
     aspect: "aspect-[4/3]"
   },
@@ -21,7 +21,7 @@ const projects = [
     title: "Pulse Health",
     category: "Mobile",
     tags: "Mobile App",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDHWvRy3yebGGT18qt7NQXWnX8FJW_EYDkCOxCpqFx8ckIOC2gFQ9e4t0Us7m6PnZOO-C4Ae0Ev3zzTA5BDrsdnvYgqO_jsegsk2zwdfJXKdnTMx9OV52dDaoBR-DnJgIuoHnaU4-lV_v80VCP4tVe8z_drITdzzkmqGj9GuDFRRmH58trcwH4YvZRPqHdBiVf5QtzJYU1x_fwTf9Ta-vM5mPk_o8fmIch0_sbexmblqVCjQdyQKdGD",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=2070&auto=format&fit=crop",
     colSpan: "md:col-span-5",
     aspect: "aspect-[1/1]"
   },
@@ -30,7 +30,7 @@ const projects = [
     title: "Kinetica AI Engine",
     category: "AI",
     tags: "Fintech Dashboard",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBlP8d9e5_8c3BafdOHenf6UpXwCfOeC8S_AqSnP5RLjY84pp1LboG1X8ixdLhGnI0fbANOqcnqsBkALtWKG1-6R9q964lE806_eQJm7lpLR-zVZzG9unxn66Emyr4Gdiaz9inAim1YVACCtRL4w2Ok9uUURvwdTXdBrQ-oa7lcmP1OwP4GJzpYNUA_cYjB12zSDMQNRM8Y5VF8JaHD5yvyTjw1ESch9tt8JavIaKCPVRcqPiUT18SV",
+    image: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=2000&auto=format&fit=crop",
     colSpan: "md:col-span-12",
     aspect: "aspect-[21/9]",
     extraTags: ["AI MODELING", "DATA VIZ"]
@@ -40,7 +40,7 @@ const projects = [
     title: "Aurelius Store",
     category: "Web",
     tags: "Retail Experience",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuCYR1JLRxMIp4MkFMVYBEiaA6bWf9-fXyP5EnPhBhU8bDxEBBGH6w5C_0A28vNEMl3rydKB2AcJytbJGOf-5zXkCQQmbx3l00Hwy9ro1JXKSfxl0N7a8XAdx7PTsV5_oECcqUAjEu7KVlRLyP75Ud6eoeA0C4naH8s8cMrGTT6pMxiTdMcJhKMX61RCOrVaFNCPo82rKqKqn5JjeGiG3fR0USDoQ3dDGkHJxnJzTfyAAWoHr5dHP-09",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop",
     colSpan: "md:col-span-6",
     aspect: "aspect-[1/1]"
   },
@@ -49,7 +49,7 @@ const projects = [
     title: "Flow Work",
     category: "UI/UX",
     tags: "SaaS UI/UX",
-    image: "https://lh3.googleusercontent.com/aida-public/AB6AXuB8-FYtwFYV5PO-mnQEgrsguMaIJ85M7_UxutTGWzP4u0BvKrH5ihMvyD-cnAjcyPHfGWAG7wS_Fa2OiqKL5pyuUsefAXGk8n1BNbnQlOY900zTYVTd4rqJflaI6mMNRbaOiGm2WynzuElcshq9voAkfPo1ZCHvLUU9WYDWdz9i6irlNnd8A-xrr9SzhniRVZ85V0LjFofD7jjxqhjMSnpLOctzA_FKuMav9vy4AyaiJjKC9qM8UILu",
+    image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=2000&auto=format&fit=crop",
     colSpan: "md:col-span-6",
     aspect: "aspect-[1/1]"
   }
@@ -134,9 +134,9 @@ export default function Portfolio() {
                   <p className="font-body-md text-on-surface-variant opacity-70">{project.tags}</p>
                 </div>
                 {project.extraTags ? (
-                  <div className="flex gap-4">
+                  <div className="flex flex-wrap gap-2 md:gap-4">
                     {project.extraTags.map(tag => (
-                      <span key={tag} className="px-4 py-2 bg-surface-container rounded-full text-label-caps">
+                      <span key={tag} className="px-4 py-2 bg-surface-container rounded-full text-[10px] md:text-label-caps whitespace-nowrap">
                         {tag}
                       </span>
                     ))}

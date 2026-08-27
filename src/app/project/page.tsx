@@ -32,7 +32,7 @@ export default function ProjectDetail() {
           <img
             className="w-full h-full object-cover"
             alt="Luminance Dashboard"
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpnLxZBWR6rW-aF-wJWBOhCBSrqyo0nTMdWce3SGwEVMLcxY_7Y1othd9Nb3Ec9f8v2bWZWFrsAHVHNWTk-Af_d-47MzVpv7kDsl3IWJDr-MqhH_bmD8m4jx6qaR-K_khGexy4kwvYTWeDG2pJB6i6tObxrj0klTHTQnlGiij60UCJZLiA5zxq9A-kY7tRaw9eymY4LqSb1isMbjkcA2RskW9DungLkfu202GBar3hV33nUbc8TzaX"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpnLxZBWR6rW-aF-wJWBOhCBSrqyo0nTMdWce3SGwEVMLcxY_7Y1othd9Nb3Ec9f8v2bWZWFrsAHVHNWTk-Af_d-47MzVpv7kDsl3IWJDr-MqhH_bmD8m4jx6qaR-K_khGexy4kwvYTWeDG2pJB6i6tObxrj0klTHTQnlGiij60UCJZLiA5zxq9A-kY7tRaw9eymY4LqSb1isMbjkcA2RskW9DungLkfu202GBar3hV33nUbc8TzaX=w2048"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
         </ScrollReveal>
@@ -91,7 +91,7 @@ export default function ProjectDetail() {
               <img
                 className="w-full h-full object-cover hover:scale-110 transition-transform duration-700"
                 alt="UX research"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuABeo_CdwIFa2D3X-UM1j55m-fEzneuclq2pOIptEpvHvxklrJ5Sa9tc4Ujxr3lKMEcLviZEz72WtgsDsQcDW4d-6f2Ce-ZBDZ6uvHYorrBnZ8n9lrjHllm0sYrKAS8PDvAVU4yEa709GUk6LzoURQ6-sj02md0Qw3tnqBjQuoVI2PnmzCl_cg4TIYDfDpibNYzJ4LRpMrNIGqC-6J87LkHBXl_2-wnCdAJAHrVpBBVVojS5dI0uBFr"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuABeo_CdwIFa2D3X-UM1j55m-fEzneuclq2pOIptEpvHvxklrJ5Sa9tc4Ujxr3lKMEcLviZEz72WtgsDsQcDW4d-6f2Ce-ZBDZ6uvHYorrBnZ8n9lrjHllm0sYrKAS8PDvAVU4yEa709GUk6LzoURQ6-sj02md0Qw3tnqBjQuoVI2PnmzCl_cg4TIYDfDpibNYzJ4LRpMrNIGqC-6J87LkHBXl_2-wnCdAJAHrVpBBVVojS5dI0uBFr=w2048"
               />
             </ScrollReveal>
           </div>
@@ -112,7 +112,7 @@ export default function ProjectDetail() {
               <img
                 className="w-full h-full object-cover"
                 alt="Information Architecture"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqoNqVKpqcQiBYfVNYQsq8Rnsu24M3POGjHF9b7UvvNLGgfi6u5NDZtTrCbMjOiXIVsWxs5DHkFPonWRMP9kk1qXC91WeZSyjUUzKjp2_8hMsVTGg-tROTL2uppe6-4jbsaa2lNYYvONYGtfFtsJeWgPGOx1IvHQxJYNscmAlHuAgl8Et3Fd1XsLXWfWjhTyP50B9rAn7R6h18yKyjeajLzW3Rd7T2wsw0PmxJntBbXhu3CcOd_eDT"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqoNqVKpqcQiBYfVNYQsq8Rnsu24M3POGjHF9b7UvvNLGgfi6u5NDZtTrCbMjOiXIVsWxs5DHkFPonWRMP9kk1qXC91WeZSyjUUzKjp2_8hMsVTGg-tROTL2uppe6-4jbsaa2lNYYvONYGtfFtsJeWgPGOx1IvHQxJYNscmAlHuAgl8Et3Fd1XsLXWfWjhTyP50B9rAn7R6h18yKyjeajLzW3Rd7T2wsw0PmxJntBbXhu3CcOd_eDT=w2048"
               />
             </ScrollReveal>
           </div>
@@ -187,7 +187,7 @@ export default function ProjectDetail() {
               <img
                 className="w-full h-auto"
                 alt="Development Code"
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBREOW6USwcZCQGyQR3l5wKazlb4-F6QbyXbfEK5w5cjO6_DuWlPSvimK8LAI4ZIgUQ9jdA3zuR8-ltZ4uOQMmePQzQcpKnElopZcOYL1LI2HMvPCtazDFkcoeyQ4FskFHi1yw6UHK9bKVP5qtbsw_Y1kkkHuBpsXJ8CzDIGy7qhxdQhzDHYS-DaJFgPK0MxVOZoryWmqKSlk0gWJxQ4JGTCN3LVQKk9WIhRFRr6L0-GlaxPnrvznhs"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBREOW6USwcZCQGyQR3l5wKazlb4-F6QbyXbfEK5w5cjO6_DuWlPSvimK8LAI4ZIgUQ9jdA3zuR8-ltZ4uOQMmePQzQcpKnElopZcOYL1LI2HMvPCtazDFkcoeyQ4FskFHi1yw6UHK9bKVP5qtbsw_Y1kkkHuBpsXJ8CzDIGy7qhxdQhzDHYS-DaJFgPK0MxVOZoryWmqKSlk0gWJxQ4JGTCN3LVQKk9WIhRFRr6L0-GlaxPnrvznhs=w2048"
               />
             </div>
           </ScrollReveal>
@@ -234,7 +234,7 @@ export default function ProjectDetail() {
                   <img
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     alt="Aura Home Ecosystem"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5ztixNKIEcT4G_BP5hEb1TxsIQ8cv5b41Ks24i-aClX1tuqJ6I6Nkbhb2VeIu9eKmay5JjqjBPGdIQXIj4sMJHg6e6P9-R2YWNrTjh8Z8v_lzlvWxKrYpKnErdBPfXwc-JkLpwZU93cSEJZym7oiMyKlqQF_2ILjZJqQ7Ey_lTdMAMvB8Nrkki7gVGhZSQeDX8NsHa4JJ8y9O6q5TEBGNMBOlwLYhHWAXCJIrpX0amM4sA_Q4yJV"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL5ztixNKIEcT4G_BP5hEb1TxsIQ8cv5b41Ks24i-aClX1tuqJ6I6Nkbhb2VeIu9eKmay5JjqjBPGdIQXIj4sMJHg6e6P9-R2YWNrTjh8Z8v_lzlvWxKrYpKnErdBPfXwc-JkLpwZU93cSEJZym7oiMyKlqQF_2ILjZJqQ7Ey_lTdMAMvB8Nrkki7gVGhZSQeDX8NsHa4JJ8y9O6q5TEBGNMBOlwLYhHWAXCJIrpX0amM4sA_Q4yJV=w2048"
                   />
                 </div>
                 <div className="p-8">
@@ -250,7 +250,7 @@ export default function ProjectDetail() {
                   <img
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                     alt="Vogue Digital Flagship"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDMwsw8YrzL3WIdCc4sSS-hZgRG0_MbeKqplbKEXArgtvc9cDUZAWuuuemtW6VToHIxc7YSIBYwlDj97A-2JTOwJJAWJcOtfRjMOYOhvcSstjO4rdxNoWuNlCBqS52Yv8xVH3SVhpE4SPSSKpP6G8X5z-6tPGdi47ZiDxIkufUsuvs6gP5lk8P04cTlUYAd9nayUP6CLQBtBClFS3HzbwaPP7E0vEcNpdRqafYnaNurj8u9xieaaci"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDMwsw8YrzL3WIdCc4sSS-hZgRG0_MbeKqplbKEXArgtvc9cDUZAWuuuemtW6VToHIxc7YSIBYwlDj97A-2JTOwJJAWJcOtfRjMOYOhvcSstjO4rdxNoWuNlCBqS52Yv8xVH3SVhpE4SPSSKpP6G8X5z-6tPGdi47ZiDxIkufUsuvs6gP5lk8P04cTlUYAd9nayUP6CLQBtBClFS3HzbwaPP7E0vEcNpdRqafYnaNurj8u9xieaaci=w2048"
                   />
                 </div>
                 <div className="p-8">

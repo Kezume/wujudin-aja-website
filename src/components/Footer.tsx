@@ -90,7 +90,7 @@ export default function Footer() {
               </li>
             </ul>
           </div>
-          <div className="space-y-4 hidden md:block">
+          <div className="space-y-4">
             <h5 className="font-body-md text-body-lg font-bold text-white">
               Bantuan
             </h5>
