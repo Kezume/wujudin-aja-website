@@ -20,7 +20,7 @@ export default function NotFound() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-xl bg-white/20 backdrop-blur-xl border border-glass-border shadow-2xl flex items-center justify-center overflow-hidden rotate-12 group hover:rotate-0 transition-transform duration-700">
               {/* High-end placeholder for 3D/Abstract visual */}
               <div
-                className="absolute inset-0 opacity-80 bg-cover bg-center"
+                className="absolute inset-0 opacity-80 bg-cover bg-left"
                 style={{ backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuB9wK8Kar0T1j8Y7PBXrWjFqdMjayOnYcBJprArEh7hpZiFvbAzI5eyQfIhRKFfDmzEplfKeWKfgo7M5IWmxaoag6UYGVEg-eFT4DompFFEMhpfjNcI7JFRB8t1Eh_7aOOVV_hdBhOdvWh24pBKMSBV-UJjVoBhv9UR29CV4HpkNGGBOBWFy6H3LjyFay8V4ruVQFJzxRsyubRMguLn9JTNf7fWxgB6NznlmKFbYG7tIyExXL_r_adi')" }}
               ></div>
               <span className="material-symbols-outlined text-primary text-[80px] md:text-[120px] opacity-40 mix-blend-overlay">construction</span>
