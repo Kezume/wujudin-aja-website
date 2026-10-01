@@ -1,5 +1,6 @@
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 import Link from "next/link";
 
 export const metadata = {
@@ -17,7 +18,7 @@ export default function Services() {
             OUR EXPERTISE
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl mb-6">
-            Layanan Kami Mewujudkan <span className="text-primary italic">Ambisi Anda.</span>
+            <TextReveal delay={100}>Layanan Kami Mewujudkan Ambisi Anda.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
             Dari konsep abstrak hingga produk digital yang siap mendominasi pasar. Kami menggabungkan presisi teknis dengan estetika editorial.

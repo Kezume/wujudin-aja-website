@@ -1,5 +1,6 @@
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 
 export const metadata = {
   title: "Proses Kerja | Wujudin - Ide Jadi Nyata",
@@ -15,7 +16,7 @@ export default function Process() {
             METODOLOGI KAMI
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl mb-8 leading-[1.1]">
-            Bagaimana Ide Anda <br /><span className="text-primary italic">Menjadi Nyata.</span>
+            <TextReveal delay={100}>Bagaimana Ide Anda Menjadi Nyata.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
             Kami menggabungkan visi kreatif dengan presisi teknis untuk membangun produk digital kelas dunia melalui kolaborasi transparan.

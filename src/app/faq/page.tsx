@@ -2,6 +2,7 @@
 
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 import { useState } from "react";
 
 const faqs = [
@@ -45,7 +46,7 @@ export default function FAQ() {
             FAQS
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl mb-8">
-            Pertanyaan yang Sering Diajukan.
+            <TextReveal delay={100}>Pertanyaan yang Sering Diajukan.</TextReveal>
           </h1>
         </ScrollReveal>
         

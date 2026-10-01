@@ -1,5 +1,6 @@
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 import Link from "next/link";
 
 export const metadata = {
@@ -17,8 +18,7 @@ export default function Contact() {
             Kontak Kami
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl text-on-surface mb-6">
-            Mari Diskusikan <span className="text-primary italic">Ide Besar</span>{" "}
-            Anda.
+            <TextReveal delay={100}>Mari Diskusikan Ide Besar Anda.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
             Kami membantu mengubah visi strategis menjadi produk digital yang

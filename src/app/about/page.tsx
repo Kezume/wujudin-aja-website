@@ -1,5 +1,6 @@
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 
 export const metadata = {
   title: "Tentang Kami | Wujudin - Ide Jadi Nyata",
@@ -19,7 +20,7 @@ export default function About() {
             Our Legacy & Future
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl mb-unit">
-            Membangun Standar Baru <span className="text-primary">Solusi Digital.</span>
+            <TextReveal delay={100}>Membangun Standar Baru Solusi Digital.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant mt-8 max-w-2xl mx-auto">
             Kami bukan sekadar studio desain. Kami adalah mitra strategis yang

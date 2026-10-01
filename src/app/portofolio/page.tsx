@@ -2,6 +2,7 @@
 
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 import { useState } from "react";
 
 const categories = ["Semua", "Web", "Mobile", "UI/UX", "AI", "Dashboard"];
@@ -73,7 +74,7 @@ export default function Portfolio() {
             OUR SHOWCASE
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl mb-6 max-w-4xl mx-auto">
-            Portofolio Produk Digital <span className="text-primary italic">Berkualitas.</span>
+            <TextReveal delay={100}>Portofolio Produk Digital Berkualitas.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto opacity-80">
             Dari konsep abstrak menjadi ekosistem digital yang fungsional. Kami membantu brand masa depan tumbuh melalui desain presisi dan teknologi mutakhir.

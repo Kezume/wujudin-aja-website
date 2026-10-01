@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Sora, Hanken_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import SmoothScroll from "@/components/SmoothScroll";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -33,7 +34,7 @@ export default function RootLayout({
   return (
     <html
       lang="id"
-      className={`${sora.variable} ${hankenGrotesk.variable} ${jetbrainsMono.variable} scroll-smooth`}
+      className={`${sora.variable} ${hankenGrotesk.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         <link
@@ -42,9 +43,12 @@ export default function RootLayout({
         />
       </head>
       <body className="font-body-md overflow-x-hidden min-h-screen antialiased bg-background text-on-surface">
-        <Navbar />
-        {children}
-        <Footer />
+        <SmoothScroll>
+          <div className="fixed inset-0 noise-overlay z-50 pointer-events-none"></div>
+          <Navbar />
+          {children}
+          <Footer />
+        </SmoothScroll>
       </body>
     </html>
   );

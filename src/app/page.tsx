@@ -1,5 +1,6 @@
 import MagneticButton from "@/components/MagneticButton";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextReveal from "@/components/TextReveal";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -14,7 +15,7 @@ export default function Home() {
             DIGITAL PRODUCT STUDIO
           </span>
           <h1 className="font-display-xl text-display-xl-mobile md:text-display-xl">
-            Ide Jadi Nyata.
+            <TextReveal delay={100}>Ide Jadi Nyata.</TextReveal>
           </h1>
           <p className="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
             Digital Product Studio & Technology Partner based in Indonesia,
